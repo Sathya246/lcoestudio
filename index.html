@@ -1034,7 +1034,7 @@ footer{text-align:center;font-size:.72rem;letter-spacing:.2em;text-transform:upp
 const WHATSAPP='5493444518451';
 const NAVIDAD_DIAS=['2026-12-22','2026-12-23','2026-12-24'];
 /* Regalos que circulan (por código). Si alguno se vende y se saca de la web, desaparece solo. */
-const NAVIDAD_ARTS=['0505','0462','0503','0038','0540','0506','0447','0508','0431','0501','0452','0124','0507','0022','0509','0241','0500','80204','0511','0445','0504','0245','0518','0553','0513','0034','0514','0502','0516','0664','0517'];
+const NAVIDAD_ARTS=['0505','0482','0462','0503','0489','0038','0540','0476','0506','0447','0484','0508','0479','0431','0501','0494','0452','0124','0477','0507','0022','0490','0509','0486','0241','0500','0492','80204','0511','0480','0445','0493','0504','0245','0487','0518','0553','0495','0513','0034','0488','0514','0483','0502','0516','0481','0664','0517','0478'];
 function navidadActiva(){
   if(/[?&]navidad=1/.test(location.search))return true;
   try{return NAVIDAD_DIAS.includes(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Argentina/Buenos_Aires',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()))}catch(e){return false}
