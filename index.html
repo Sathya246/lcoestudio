@@ -1034,7 +1034,7 @@ footer{text-align:center;font-size:.72rem;letter-spacing:.2em;text-transform:upp
 const WHATSAPP='5493444518451';
 const NAVIDAD_DIAS=['2026-12-22','2026-12-23','2026-12-24'];
 /* Regalos que circulan (por código). Si alguno se vende y se saca de la web, desaparece solo. */
-const NAVIDAD_ARTS=['0505','0482','0462','0503','0489','0038','0540','0476','0506','0447','0484','0508','0479','0431','0501','0494','0452','0124','0477','0507','0022','0490','0509','0486','0241','0500','0492','80204','0511','0480','0445','0493','0504','0245','0487','0518','0553','0495','0513','0034','0488','0514','0502','0516','0664','0517'];
+const NAVIDAD_ARTS=['0505','0482','0462','0503','0489','0038','0540','0476','0506','0447','0484','0508','0479','0431','0501','0494','0452','0124','0477','0507','0022','0490','0509','0486','0241','0500','0492','80204','0511','0480','0445','0493','0504','0245','0487','0518','0553','0495','0513','0034','0488','0514','0502','0664','0517'];
 function navidadActiva(){
   if(/[?&]navidad=1/.test(location.search))return true;
   try{return NAVIDAD_DIAS.includes(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Argentina/Buenos_Aires',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()))}catch(e){return false}
@@ -1078,8 +1078,6 @@ const PRODUCTOS=[
   {linea:'etiqueta',categoria:'Camisas y blusas',nombre:'Camisa Mao Ginebra arena con flores verdes',marca:'',talle:'',precio:49999,foto:'v/p/dic-0530-verde.jpg',art:'0530',ref:'0530-verde',fecha:'2026-12-22'},
   {linea:'etiqueta',categoria:'Vestidos y polleras',nombre:'Vestido Dalia estampado fondo rosa',marca:'',talle:'',precio:39999,foto:'v/p/dic-0671-rosa.jpg',art:'0671',ref:'0671-rosa',fecha:'2026-12-22'},
   {linea:'etiqueta',categoria:'Vestidos y polleras',nombre:'Vestido Dalia estampado fondo camel',marca:'',talle:'',precio:39999,foto:'v/p/dic-0671-camel.jpg',art:'0671',ref:'0671-camel',fecha:'2026-12-22'},
-  {linea:'etiqueta',categoria:'Vestidos y polleras',nombre:'Vestido Phuket con flores azules',marca:'',talle:'',precio:45500,foto:'v/p/dic-0672-azul.jpg',art:'0672',ref:'0672-azul',fecha:'2026-12-22'},
-  {linea:'etiqueta',categoria:'Vestidos y polleras',nombre:'Vestido Phuket con flores rosas',marca:'',talle:'',precio:45500,foto:'v/p/dic-0672-rosa.jpg',art:'0672',ref:'0672-rosa',fecha:'2026-12-22'},
   {linea:'etiqueta',categoria:'Remeras y tops',nombre:'Musculosa Felir camel con encaje natural',marca:'',talle:'',precio:45500,foto:'v/p/dic-0673.jpg',art:'0673',fecha:'2026-12-22'},
   {linea:'etiqueta',categoria:'Vestidos y polleras',nombre:'Pollera Fleir Ferragamo cruzada color arena',marca:'',talle:'',precio:39999,foto:'v/p/dic-0674.jpg',art:'0674',fecha:'2026-12-22'},
   {linea:'etiqueta',categoria:'Vestidos y polleras',nombre:'Vestido Isabel largo liso rojo',marca:'',talle:'',precio:19999,foto:'v/p/dic-0675.jpg',art:'0675',fecha:'2026-12-22'},
@@ -1315,7 +1313,6 @@ const PRODUCTOS=[
   {linea:'circular',categoria:'Vestidos y polleras',nombre:'Pollera de jean negra cargo',marca:'',talle:'M',precio:5000,foto:'v/p/circ2-4.jpg',art:'0153',fecha:''},
   {linea:'circular',categoria:'Tejidos',nombre:'Sweater calado beige',marca:'',talle:'S',precio:5000,foto:'v/p/circ2-7.jpg',art:'0199',fecha:''},
   {linea:'circular',categoria:'Tejidos',nombre:'Sweater calado verde',marca:'',talle:'M',precio:6900,foto:'v/p/circ2-8.jpg',art:'0288',fecha:''},
-  {linea:'circular',categoria:'Vestidos y polleras',nombre:'Vestido largo de lino con moños',marca:'DeLucca',talle:'Único',precio:30000,foto:'v/p/circ2-9.jpg',art:'0429',fecha:''},
   {linea:'circular',categoria:'Shorts',nombre:'Short de jean blanco desflecado',marca:'',talle:'40',precio:9900,foto:'v/p/circ2-10.jpg',art:'0204',fecha:''},
   {linea:'circular',categoria:'Shorts',nombre:'Short de lino verde con elástico en la cintura',marca:'H&M',talle:'M',precio:7900,foto:'v/p/circ3-2.jpg',art:'0274',fecha:'2026-11-11'},
   {linea:'circular',categoria:'Vestidos y polleras',nombre:'Vestido floreado con frufrú azul',marca:'',talle:'M',precio:17500,foto:'v/p/circ2-11.jpg',art:'0395',fecha:''},
@@ -1373,7 +1370,6 @@ const PRODUCTOS=[
   {linea:'etiqueta',categoria:['Accesorios','Carteras'],nombre:'Canasto de algodón a rombos camel',marca:'Cód. prov. 34UC2552',talle:'',precio:35600,foto:'v/p/cart-0518.jpg',art:'0518',fecha:'2026-11-17'},
   {linea:'etiqueta',categoria:['Accesorios','Carteras'],nombre:'Canasto de rafia estampada · animal print',marca:'Cód. prov. 12UN9048 C',talle:'',precio:23600,foto:'v/p/cart-0513.jpg',art:'0513',fecha:'2026-11-17'},
   {linea:'etiqueta',categoria:['Accesorios','Carteras'],nombre:'Canasto de rafia estampada · cebra',marca:'Cód. prov. 12UN9048 B',talle:'',precio:23600,foto:'v/p/cart-0514.jpg',art:'0514',fecha:'2026-11-17'},
-  {linea:'etiqueta',categoria:['Accesorios','Carteras'],nombre:'Canasto de rafia trenzado marrón con asa de bambú',marca:'Cód. prov. 12U07583',talle:'',precio:29999,foto:'v/p/cart-0516.jpg',art:'0516',fecha:'2026-11-17'},
   {linea:'etiqueta',categoria:['Accesorios','Carteras'],nombre:'Canasto de red de eco cuero negro',marca:'Cód. prov. 12U07582',talle:'',precio:25000,foto:'v/p/cart-0517.jpg',art:'0517',fecha:'2026-11-17'},
   {linea:'etiqueta',categoria:['Accesorios','Cintos'],nombre:'Cinto ancho de cuero marrón con ojalillos',marca:'Cápsula Corazón',talle:'',precio:6999,foto:'v/p/cinto-0525.jpg',art:'0525',fecha:'2026-11-17'},
   {linea:'etiqueta',categoria:['Accesorios','Cintos'],nombre:'Cinto cadena con medallones labrados',marca:'Cápsula Corazón',talle:'',precio:6999,foto:'v/p/cinto-0526.jpg',art:'0526',fecha:'2026-11-17'},
